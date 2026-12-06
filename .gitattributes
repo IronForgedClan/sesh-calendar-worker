@@ -1,0 +1,10 @@
+# Normalize line endings to LF in the repo AND working tree, overriding a local
+# core.autocrlf=true. Without this, Windows checkouts get CRLF and any non-Windows
+# git client sees every tracked file as fully modified.
+* text=auto eol=lf
+
+# Binary assets: never normalize or diff their bytes.
+*.png   binary
+*.jpg   binary
+*.ico   binary
+*.pdf   binary
