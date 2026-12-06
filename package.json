@@ -19,7 +19,7 @@
     "secrets:doppler": "doppler secrets download --no-file --format json --project sesh-calendar-worker --config prd | node scripts/doppler-to-worker.mjs SERVICE_KEY SYNC_SECRET SPREADSHEET_ID | doppler run --project ironforged-ci --config prd -- wrangler secret bulk"
   },
   "devDependencies": {
-    "@vitest/coverage-v8": "^3.0.7",
+    "@vitest/coverage-v8": "^3.2.7",
     "eslint": "^8.57.1",
     "eslint-config-prettier": "^10.1.9",
     "prettier": "^3.10.2",
