@@ -24,8 +24,8 @@ sheet; turn it on with `["0 */2 * * *"]` at cutover.
 
 ## Configuration
 
-Vars (`wrangler.jsonc`): `GUILD_ID`, `SPREADSHEET_ID`, `SHEET_NAME`, `IF_API_ORIGIN`.
-Secrets: `SERVICE_KEY` (must equal ironforged-services' `SERVICE_KEY`), optional `SYNC_SECRET`.
+Vars (`wrangler.jsonc`): `GUILD_ID`, `SHEET_NAME`, `IF_API_ORIGIN`.
+Secrets: `SERVICE_KEY` (must equal ironforged-services' `SERVICE_KEY`), `SPREADSHEET_ID` (the sheet the sync writes; kept out of this public repo), optional `SYNC_SECRET`.
 
 ## Commands
 

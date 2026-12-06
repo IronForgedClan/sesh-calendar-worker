@@ -14,7 +14,6 @@
 
   "vars": {
     "GUILD_ID": "1079974470187491349",
-    "SPREADSHEET_ID": "1ME5MvznNQy_F9RYIl8tqFTzw-6dSDyv7EX-Ln_Sq7HI",
     "SHEET_NAME": "Active",
     // ironforged-services: host lookups and the Google Sheets write (it holds the Google credentials).
     "IF_API_ORIGIN": "https://api.ironforged.dev",
