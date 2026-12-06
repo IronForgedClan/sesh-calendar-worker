@@ -350,7 +350,6 @@ export default {
       return jsonResponse(
         {
           guildId: env.GUILD_ID,
-          spreadsheetId: env.SPREADSHEET_ID,
           sheetName: env.SHEET_NAME,
           apiUrl: env.IF_API_ORIGIN,
           serviceKeyConfigured: !!env.SERVICE_KEY,
