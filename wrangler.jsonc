@@ -6,17 +6,17 @@
   // Callers use the custom domain, never workers.dev.
   "routes": [{ "pattern": "sesh.ironforged.dev", "custom_domain": true }],
 
-  // Crons are off until cutover: the cron rewrites the shared Google Sheet, and the worker being
-  // replaced still runs it every 2 hours. Two writers would race. Set ["0 */2 * * *"] at cutover.
+  // Every 2 hours: sync sesh.fyi events into the shared Google Sheet. The old personal-account worker
+  // stopped its schedule on 2026-12-07, so this is the only writer.
   "triggers": {
-    "crons": [],
+    "crons": ["0 */2 * * *"],
   },
 
   "vars": {
     "GUILD_ID": "1079974470187491349",
     "SHEET_NAME": "Active",
     // ironforged-services: host lookups and the Google Sheets write (it holds the Google credentials).
-    "IF_API_ORIGIN": "https://api.ironforged.dev",
+    "IF_API_ORIGIN": "https://api.ironforged.gg",
   },
 
   // Secrets (npm run secrets:doppler): SERVICE_KEY authenticates this worker to ironforged-services
