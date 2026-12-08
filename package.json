@@ -1,6 +1,6 @@
 {
   "name": "sesh-calendar-worker",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "description": "Cloudflare Worker to sync Sesh calendar events to Google Sheets",
   "type": "module",
   "main": "src/index.js",

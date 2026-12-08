@@ -4,7 +4,12 @@
   "main": "src/index.js",
   "compatibility_date": "2024-01-01",
   // Callers use the custom domain, never workers.dev.
-  "routes": [{ "pattern": "sesh.ironforged.dev", "custom_domain": true }],
+  // sesh.ironforged.gg is the name to use. sesh.ironforged.dev stays only until the site's next
+  // production build, whose bundle still calls it (VITE_SESH_URL); then remove it.
+  "routes": [
+    { "pattern": "sesh.ironforged.gg", "custom_domain": true },
+    { "pattern": "sesh.ironforged.dev", "custom_domain": true },
+  ],
 
   // Every 2 hours: sync sesh.fyi events into the shared Google Sheet. The old personal-account worker
   // stopped its schedule on 2026-12-07, so this is the only writer.
