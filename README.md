@@ -34,3 +34,5 @@ Secrets: `SERVICE_KEY` (must equal ironforged-services' `SERVICE_KEY`), `SPREADS
 
 - `npm run secrets:doppler`: pushes the secrets from Doppler (`sesh-calendar-worker/prd`) to the Worker.
 - `npm run deploy:doppler`: deploys with the Cloudflare token from Doppler (`ironforged-ci/prd`).
+
+Built with AI assistance (Claude Code).
